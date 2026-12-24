@@ -1,10 +1,9 @@
 {
-  "version": "0.17",
-  "versionCode": 17,
-  "file": "family-calendar-0.17.apk",
-  "sha256": "22199aa73d14098092adc0d9db694fb94c48eedffe5855e2e2ebe112e0d047b6",
+  "version": "0.18",
+  "versionCode": 18,
+  "file": "family-calendar-0.18.apk",
+  "sha256": "1804c8335e38be17fe5529d4adc32bf2c619df70b5e27609d5c2a71f25fd19e6",
   "notes": [
-    "Timers ring when the phone is on silent.",
-    "Update the app from inside the app."
+    "Six new pictures to choose from in Family."
   ]
 }
