@@ -1,11 +1,13 @@
 {
-  "version": "0.22",
-  "versionCode": 22,
-  "file": "family-calendar-0.22.apk",
-  "sha256": "f4093b5638a23b0abb5cff0b002cd7bf05521d8fc53659e28cfb9d6393470170",
+  "version": "0.23",
+  "versionCode": 23,
+  "file": "family-calendar-0.23.apk",
+  "sha256": "a6905f7cd412074a47262c7ee4ddae213996ad53e609920ceb23e132e79c1b52",
   "notes": [
-    "All-day activities can go on for several days, with a last day.",
-    "Month view shows week numbers.",
-    "Fixed: an activity on several days is now changed or deleted as one activity."
+    "The app has a new name: Our Roof. Everything you have saved is kept.",
+    "Add activities by telling Claude about them and tapping the link it writes.",
+    "Dates you have removed from a repeating activity can be put back.",
+    "A calmer page when a timer rings.",
+    "New activity: \"Who's going?\" is now below the day."
   ]
 }
