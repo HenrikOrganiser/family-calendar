@@ -1,0 +1,10 @@
+{
+  "version": "0.17",
+  "versionCode": 17,
+  "file": "family-calendar-0.17.apk",
+  "sha256": "22199aa73d14098092adc0d9db694fb94c48eedffe5855e2e2ebe112e0d047b6",
+  "notes": [
+    "Timers ring when the phone is on silent.",
+    "Update the app from inside the app."
+  ]
+}
