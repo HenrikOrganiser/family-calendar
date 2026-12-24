@@ -1,12 +1,12 @@
 {
-  "version": "0.20",
-  "versionCode": 20,
-  "file": "family-calendar-0.20.apk",
-  "sha256": "aaf230a536c59f887a0d3c64aa4fa83c3c7b27acc809eb512978189fa2f24d86",
+  "version": "0.21",
+  "versionCode": 21,
+  "file": "family-calendar-0.21.apk",
+  "sha256": "592624c5f49a165fd978a72390dd1766138c5c53a25956f20ea522e06f95cc58",
   "notes": [
-    "Better reading of recipes from a photo, and automatic tags such as Chicken or Vegetarian.",
-    "Shopping from recipes: shorter names, amounts added up, and things you usually have at home aren't ticked.",
-    "One activity on several days, and a new start date for repeating activities.",
-    "Shopping lists: remove several items at once, or clear the whole list."
+    "A ringing timer can be stopped without unlocking the phone.",
+    "Recipes: remove one from this week's meals on its page, and find Add to a shopping list at the top.",
+    "Repeating activities are simpler to change and delete.",
+    "Check for updates can be tapped again."
   ]
 }
