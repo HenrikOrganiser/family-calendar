@@ -1,9 +1,9 @@
 {
-  "version": "0.18",
-  "versionCode": 18,
-  "file": "family-calendar-0.18.apk",
-  "sha256": "1804c8335e38be17fe5529d4adc32bf2c619df70b5e27609d5c2a71f25fd19e6",
+  "version": "0.19",
+  "versionCode": 19,
+  "file": "family-calendar-0.19.apk",
+  "sha256": "aff5692e4ca213dfe2659fe922019cee3ccd3d56ee92875d7a746a75668ef35e",
   "notes": [
-    "Six new pictures to choose from in Family."
+    "Fixed: an update could stop without saying why. Android now asks you to confirm, and the card says so if it isn't installed."
   ]
 }
