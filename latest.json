@@ -1,9 +1,12 @@
 {
-  "version": "0.19",
-  "versionCode": 19,
-  "file": "family-calendar-0.19.apk",
-  "sha256": "aff5692e4ca213dfe2659fe922019cee3ccd3d56ee92875d7a746a75668ef35e",
+  "version": "0.20",
+  "versionCode": 20,
+  "file": "family-calendar-0.20.apk",
+  "sha256": "aaf230a536c59f887a0d3c64aa4fa83c3c7b27acc809eb512978189fa2f24d86",
   "notes": [
-    "Fixed: an update could stop without saying why. Android now asks you to confirm, and the card says so if it isn't installed."
+    "Better reading of recipes from a photo, and automatic tags such as Chicken or Vegetarian.",
+    "Shopping from recipes: shorter names, amounts added up, and things you usually have at home aren't ticked.",
+    "One activity on several days, and a new start date for repeating activities.",
+    "Shopping lists: remove several items at once, or clear the whole list."
   ]
 }
