@@ -1,10 +1,12 @@
 {
-  "version": "0.29",
-  "versionCode": 29,
-  "file": "family-calendar-0.29.apk",
-  "sha256": "efbc37eb0047da4b8b8f0632521c72b32805d75fa31ab6e3af12342b90a7008e",
+  "version": "0.30",
+  "versionCode": 30,
+  "file": "family-calendar-0.30.apk",
+  "sha256": "7c14d3ffb848fd82cce715940f8953886633c45f5dcc58de6091e8c5a60d9ac4",
   "notes": [
-    "Full screen for recipes is easier to read in dark mode.",
-    "Ticked ingredients and steps move away sooner."
+    "New activity has a clearer order, and the app asks before you leave something you haven't saved.",
+    "Press a volume button to stop a ringing timer.",
+    "Running timers show the time left in larger digits.",
+    "The names in Family are now the same on both phones."
   ]
 }
