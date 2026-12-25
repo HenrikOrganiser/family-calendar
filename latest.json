@@ -1,13 +1,12 @@
 {
-  "version": "0.23",
-  "versionCode": 23,
-  "file": "family-calendar-0.23.apk",
-  "sha256": "a6905f7cd412074a47262c7ee4ddae213996ad53e609920ceb23e132e79c1b52",
+  "version": "0.24",
+  "versionCode": 24,
+  "file": "family-calendar-0.24.apk",
+  "sha256": "c70f074897b38f89312677b69e47fadd4f9b6e2d105426000dd25f46446e5e54",
   "notes": [
-    "The app has a new name: Our Roof. Everything you have saved is kept.",
-    "Add activities by telling Claude about them and tapping the link it writes.",
-    "Dates you have removed from a repeating activity can be put back.",
-    "A calmer page when a timer rings.",
-    "New activity: \"Who's going?\" is now below the day."
+    "Add activities with Claude: Claude knows that \"my calendar\" means Our Roof. Copy the instructions again to use it.",
+    "Each list has its own page, with its settings and where it's stored.",
+    "Week numbers can be turned off.",
+    "Repeating activities: the box after Edit keeps still while it loads."
   ]
 }
