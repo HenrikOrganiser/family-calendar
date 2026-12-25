@@ -1,12 +1,12 @@
 {
-  "version": "0.26",
-  "versionCode": 26,
-  "file": "family-calendar-0.26.apk",
-  "sha256": "a5f2891504d6edd2a38a1502e2341dddf010d3ed7eab72b6f546b2070d11cbcc",
+  "version": "0.27",
+  "versionCode": 27,
+  "file": "family-calendar-0.27.apk",
+  "sha256": "f440915c59cfcb46be607cd546697e498721d45ce9053a0711ccb088b0d5cfdf",
   "notes": [
-    "Calendar: New activity is at the top, and the names are gathered in one button. You can save who you want to see as your default.",
-    "Rate recipes with one to five stars.",
-    "Open recipes from Claude by tapping a link. Copy the instructions again under Settings > Add with Claude to use it.",
-    "The app's icon is a darker blue."
+    "Recipes: turn the phone on its side to see the ingredients and the steps side by side.",
+    "New receipt and New recipe are at the top, with search and one filter button.",
+    "Choose meals and Shop for meals are at the top of the week.",
+    "Swipe away activities from Claude, with Undo."
   ]
 }
