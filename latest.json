@@ -1,11 +1,12 @@
 {
-  "version": "0.25",
-  "versionCode": 25,
-  "file": "family-calendar-0.25.apk",
-  "sha256": "f29c4e2def9ebcc860cb69316a9437f964aa28581094909e195bbf6fe18b862c",
+  "version": "0.26",
+  "versionCode": 26,
+  "file": "family-calendar-0.26.apk",
+  "sha256": "a5f2891504d6edd2a38a1502e2341dddf010d3ed7eab72b6f546b2070d11cbcc",
   "notes": [
-    "Month view: calmer, with a dot for each activity. Tap a date to see its activities below.",
-    "Repeating activities: the box after Edit or Delete is ready faster.",
-    "The app's folder in OneDrive is now called Our Roof. Everything in it is kept."
+    "Calendar: New activity is at the top, and the names are gathered in one button. You can save who you want to see as your default.",
+    "Rate recipes with one to five stars.",
+    "Open recipes from Claude by tapping a link. Copy the instructions again under Settings > Add with Claude to use it.",
+    "The app's icon is a darker blue."
   ]
 }
