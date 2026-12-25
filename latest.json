@@ -1,12 +1,10 @@
 {
-  "version": "0.28",
-  "versionCode": 28,
-  "file": "family-calendar-0.28.apk",
-  "sha256": "34b43c39a81d1ed4cdb149274e09b7c3f53aed4c7f8ad0108fe58ff18349d4d8",
+  "version": "0.29",
+  "versionCode": 29,
+  "file": "family-calendar-0.29.apk",
+  "sha256": "efbc37eb0047da4b8b8f0632521c72b32805d75fa31ab6e3af12342b90a7008e",
   "notes": [
-    "Recipes: tap Full screen while you cook. The screen stays on.",
-    "Tick off ingredients and steps as you go.",
-    "Recipes on their side: a running timer stays in view when you scroll.",
-    "The filter list opens right under its button."
+    "Full screen for recipes is easier to read in dark mode.",
+    "Ticked ingredients and steps move away sooner."
   ]
 }
