@@ -1,12 +1,11 @@
 {
-  "version": "0.30",
-  "versionCode": 30,
-  "file": "family-calendar-0.30.apk",
-  "sha256": "7c14d3ffb848fd82cce715940f8953886633c45f5dcc58de6091e8c5a60d9ac4",
+  "version": "0.31",
+  "versionCode": 31,
+  "file": "family-calendar-0.31.apk",
+  "sha256": "04f21becb4b5758d2e1c379b2c7d9b13bd84824e9f43761693bc7f6ac3c5abf2",
   "notes": [
-    "New activity has a clearer order, and the app asks before you leave something you haven't saved.",
-    "Press a volume button to stop a ringing timer.",
-    "Running timers show the time left in larger digits.",
-    "The names in Family are now the same on both phones."
+    "Meals: choose which day you plan from and for how many days, up to 14.",
+    "New activity: the row of days shows the dates.",
+    "Full screen for recipes: what you tick moves away almost at once."
   ]
 }
