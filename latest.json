@@ -1,10 +1,12 @@
 {
-  "version": "0.34",
-  "versionCode": 34,
-  "file": "family-calendar-0.34.apk",
-  "sha256": "d8111a1e61a439c5627ea1f7071fe333f844e1f578ae9067c9f7fb08c4d3b5cf",
+  "version": "0.35",
+  "versionCode": 35,
+  "file": "family-calendar-0.35.apk",
+  "sha256": "061056bfc35385020e1003c5f433323cd5a428d229c79f4a4d1996b248d0015a",
   "notes": [
-    "Days that have passed are faded in the week.",
-    "Overview shows how many meals each person has cooked and planned."
+    "Change the order of the sections in shopping lists.",
+    "Start shopping and Done are now at the top of shopping lists.",
+    "Pictures behind the title in Meals, Lists and Receipts.",
+    "Receipts updates faster."
   ]
 }
