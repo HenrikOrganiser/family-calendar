@@ -1,11 +1,12 @@
 {
-  "version": "0.31",
-  "versionCode": 31,
-  "file": "family-calendar-0.31.apk",
-  "sha256": "04f21becb4b5758d2e1c379b2c7d9b13bd84824e9f43761693bc7f6ac3c5abf2",
+  "version": "0.32",
+  "versionCode": 32,
+  "file": "family-calendar-0.32.apk",
+  "sha256": "3d87f6c0fec56a6f4918b56b7c1b621622c28d178ae0f3a472e8862fd91bb21c",
   "notes": [
-    "Meals: choose which day you plan from and for how many days, up to 14.",
-    "New activity: the row of days shows the dates.",
-    "Full screen for recipes: what you tick moves away almost at once."
+    "Receipts: take a quick photo at the till and add the details later.",
+    "Receipts: the app suggests the shop, amount and date from the photo.",
+    "Meals: a calendar shows exactly which days you plan.",
+    "Fixed: error 429 in the calendar."
   ]
 }
