@@ -1,12 +1,11 @@
 {
-  "version": "0.32",
-  "versionCode": 32,
-  "file": "family-calendar-0.32.apk",
-  "sha256": "3d87f6c0fec56a6f4918b56b7c1b621622c28d178ae0f3a472e8862fd91bb21c",
+  "version": "0.33",
+  "versionCode": 33,
+  "file": "family-calendar-0.33.apk",
+  "sha256": "a98e5341cb7aaff6086d68fa6df52fc9e0dfec4e815c0aab79bb56a6820ae919",
   "notes": [
-    "Receipts: take a quick photo at the till and add the details later.",
-    "Receipts: the app suggests the shop, amount and date from the photo.",
-    "Meals: a calendar shows exactly which days you plan.",
-    "Fixed: error 429 in the calendar."
+    "Photos and PDFs for today and tomorrow open without a connection.",
+    "Receipts can have several pages.",
+    "Photos on an activity can be cropped."
   ]
 }
