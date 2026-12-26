@@ -1,11 +1,10 @@
 {
-  "version": "0.33",
-  "versionCode": 33,
-  "file": "family-calendar-0.33.apk",
-  "sha256": "a98e5341cb7aaff6086d68fa6df52fc9e0dfec4e815c0aab79bb56a6820ae919",
+  "version": "0.34",
+  "versionCode": 34,
+  "file": "family-calendar-0.34.apk",
+  "sha256": "d8111a1e61a439c5627ea1f7071fe333f844e1f578ae9067c9f7fb08c4d3b5cf",
   "notes": [
-    "Photos and PDFs for today and tomorrow open without a connection.",
-    "Receipts can have several pages.",
-    "Photos on an activity can be cropped."
+    "Days that have passed are faded in the week.",
+    "Overview shows how many meals each person has cooked and planned."
   ]
 }
