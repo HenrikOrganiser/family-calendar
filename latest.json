@@ -1,12 +1,13 @@
 {
-  "version": "0.35",
-  "versionCode": 35,
-  "file": "family-calendar-0.35.apk",
-  "sha256": "061056bfc35385020e1003c5f433323cd5a428d229c79f4a4d1996b248d0015a",
+  "version": "0.36",
+  "versionCode": 36,
+  "file": "family-calendar-0.36.apk",
+  "sha256": "c68fa0090be05d8766f1bea4a3cd9fec443e2d60d3ad9f6e69e90c4dd267f7fb",
   "notes": [
-    "Change the order of the sections in shopping lists.",
-    "Start shopping and Done are now at the top of shopping lists.",
-    "Pictures behind the title in Meals, Lists and Receipts.",
-    "Receipts updates faster."
+    "Activities and shopping lists from Claude work better.",
+    "Full screen for lists.",
+    "Mark receipts as gifts.",
+    "The app asks about notifications if they are off.",
+    "Meals and Receipts are lighter to open."
   ]
 }
