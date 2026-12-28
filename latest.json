@@ -1,13 +1,13 @@
 {
-  "version": "0.36",
-  "versionCode": 36,
-  "file": "family-calendar-0.36.apk",
-  "sha256": "c68fa0090be05d8766f1bea4a3cd9fec443e2d60d3ad9f6e69e90c4dd267f7fb",
+  "version": "0.37",
+  "versionCode": 37,
+  "file": "family-calendar-0.37.apk",
+  "sha256": "54b8aacdd4063a90f2fee7a35495e0523b17daab888fb80e2c418a079ef1f329",
   "notes": [
-    "Activities and shopping lists from Claude work better.",
-    "Full screen for lists.",
-    "Mark receipts as gifts.",
-    "The app asks about notifications if they are off.",
-    "Meals and Receipts are lighter to open."
+    "New colour themes: Peach, Meadow, Party and Dark.",
+    "Swipe between photos and PDFs.",
+    "Easier to share with your partner and to join.",
+    "Lists: faster typing, and the keyboard no longer covers the line.",
+    "Plan meals and Shop for meals have swapped places."
   ]
 }
