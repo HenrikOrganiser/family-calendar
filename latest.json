@@ -1,13 +1,13 @@
 {
-  "version": "0.37",
-  "versionCode": 37,
-  "file": "family-calendar-0.37.apk",
-  "sha256": "54b8aacdd4063a90f2fee7a35495e0523b17daab888fb80e2c418a079ef1f329",
+  "version": "0.38",
+  "versionCode": 38,
+  "file": "family-calendar-0.38.apk",
+  "sha256": "6ab8fe3ccdaf693eb20a774fe9434348e64839e1471fa3df63dd3e44ee78dc55",
   "notes": [
-    "New colour themes: Peach, Meadow, Party and Dark.",
-    "Swipe between photos and PDFs.",
-    "Easier to share with your partner and to join.",
-    "Lists: faster typing, and the keyboard no longer covers the line.",
-    "Plan meals and Shop for meals have swapped places."
+    "Add pets to the family.",
+    "No children's names in the calendar when the whole family is going.",
+    "The app also works without a partner.",
+    "PDFs keep the zoom when you change page.",
+    "Files over 75 MB are saved in advance only on Wi-Fi, or on the day of the activity."
   ]
 }
