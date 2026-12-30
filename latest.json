@@ -1,13 +1,9 @@
 {
-  "version": "0.38",
-  "versionCode": 38,
-  "file": "family-calendar-0.38.apk",
-  "sha256": "6ab8fe3ccdaf693eb20a774fe9434348e64839e1471fa3df63dd3e44ee78dc55",
+  "version": "0.39",
+  "versionCode": 39,
+  "file": "family-calendar-0.39.apk",
+  "sha256": "0041d7b87337395130ba8802dd3bbc8558a23bb7aac0d28d38d85b13e65dca3e",
   "notes": [
-    "Add pets to the family.",
-    "No children's names in the calendar when the whole family is going.",
-    "The app also works without a partner.",
-    "PDFs keep the zoom when you change page.",
-    "Files over 75 MB are saved in advance only on Wi-Fi, or on the day of the activity."
+    "Notifications leave out the children's names when the whole family is going."
   ]
 }
