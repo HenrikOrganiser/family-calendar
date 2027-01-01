@@ -1,12 +1,9 @@
 {
-  "version": "0.40",
-  "versionCode": 40,
-  "file": "family-calendar-0.40.apk",
-  "sha256": "85204b01322540839ffe19ed2315720ce7ff7e28c4b262df524309fb7703255b",
+  "version": "0.41",
+  "versionCode": 41,
+  "file": "family-calendar-0.41.apk",
+  "sha256": "4db06436c8e74e5f1e198e6e0c445ea0a5fc31e93876206fb6398f2ad5980222",
   "notes": [
-    "Changing portions and who's cooking in Meals now shows at once.",
-    "Shopping lists: easier dragging, repeated items are counted, and picked items move to the bottom.",
-    "Shopping suggestions are based on what you buy.",
-    "New choices in Settings > Calendars: special days, such as Mother's Day, and hiding others' reminders."
+    "The daily backup and the export now include more of your choices in lists, recipes and receipts."
   ]
 }
